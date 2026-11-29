@@ -1,0 +1,55 @@
+% Constants
+mu0 = 4 * pi * 1e-7; % Permeability of free space (H/m)
+% Coil Parameters
+N1 = 15; 	% Number of turns in the transmitting coil
+N2 = 15; 	% Number of turns in the receiving coil
+r1 = 0.08; 	% Radius of transmitting coil (m)
+r2 = 0.08; 	% Radius of receiving coil (m)
+f = 100e3; 	% Operating frequency (Hz)
+w = 2 * pi * f;	 % Angular frequency (rad/s)
+R1 = 1; 		% Resistance of transmitting coil (Ohms)
+R2 = 1; 		% Resistance of receiving coil (Ohms)
+RL = 15; 	% Load resistance (Ohms)
+d = linspace(0.02, 0.3, 100); % Distance between coils (m)
+% Pre-allocate arrays
+efficiency = zeros(size(d));
+M = zeros(size(d));
+% Mutual inductance and efficiency calculation
+for i = 1:length(d)
+    % Mutual inductance (H)
+    M(i) = (mu0 * N1 * N2 * pi * r1^2 * r2^2) / ...
+           ((r1^2 + r2^2 + d(i)^2)^(3/2));
+    % Coupling coefficient
+    k = M(i) / sqrt((mu0 * N1^2 * pi * r1^2) * (mu0 * N2^2 * pi * r2^2));
+    % Efficiency calculation
+    Z1 = R1 + 1i * w * (M(i) - (1 / (w^2 * RL)));
+    Z2 = R2 + RL;
+    efficiency(i) = (abs(k)^2 * RL) / ...
+                    ((R1 + Z1)^2 + w^2 * M(i)^2);
+end
+% Plotting efficiency vs distance
+figure;
+plot(d, efficiency * 100, 'LineWidth', 2);
+xlabel('Distance between coils (m)');
+ylabel('Efficiency (%)');
+title('Efficiency vs Distance in WPT System');
+grid on;
+% Varying frequency
+f_range = linspace(75e3, 300e3, 100);
+efficiency_freq = zeros(size(f_range));
+for j = 1:length(f_range)
+    w = 2 * pi * f_range(j); % Angular frequency
+    M_fixed = (mu0 * N1 * N2 * pi * r1^2 * r2^2) / ...
+              ((r1^2 + r2^2 + 0.15^2)^(3/2)); % Fixed distance of 0.15 m
+    Z1 = R1 + 1i * w * (M_fixed - (1 / (w^2 * RL)));
+    Z2 = R2 + RL;
+    efficiency_freq(j) = (abs(k)^2 * RL) / ...
+                         ((R1 + Z1)^2 + w^2 * M_fixed^2);
+end
+% Plotting efficiency vs frequency
+figure;
+plot(f_range, efficiency_freq * 100, 'LineWidth', 2);
+xlabel('Frequency (Hz)');
+ylabel('Efficiency (%)');
+title('Efficiency vs Frequency in WPT System');
+grid on;
