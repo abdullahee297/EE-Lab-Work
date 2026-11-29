@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Sat Apr 27 10:32:25 2024
+# Process ID: 15432
+# Current directory: C:/Users/hp/OneDrive/Desktop/University Workspace/Assignments/DLD Lab/Simulation/CEP/bcd_7segment.runs/synth_1
+# Command line: vivado.exe -log bcd_7segment.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source bcd_7segment.tcl
+# Log file: C:/Users/hp/OneDrive/Desktop/University Workspace/Assignments/DLD Lab/Simulation/CEP/bcd_7segment.runs/synth_1/bcd_7segment.vds
+# Journal file: C:/Users/hp/OneDrive/Desktop/University Workspace/Assignments/DLD Lab/Simulation/CEP/bcd_7segment.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source bcd_7segment.tcl -notrace

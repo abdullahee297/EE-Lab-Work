@@ -1,0 +1,14 @@
+Vivado Simulator 2018.2
+Copyright 1986-1999, 2001-2018 Xilinx, Inc. All Rights Reserved.
+Running: E:/Xlinx/Vivado/2018.2/bin/unwrapped/win64.o/xelab.exe -wto 23b188cc9389497c92665d606b57e8b9 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot bcd_7segment_behav xil_defaultlib.bcd_7segment -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling architecture behavioral of entity xil_defaultlib.bcd_7segment
+Built simulation snapshot bcd_7segment_behav

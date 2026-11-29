@@ -1,0 +1,1 @@
+-wto "23b188cc9389497c92665d606b57e8b9" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "bcd_7segment_behav" "xil_defaultlib.bcd_7segment" -log "elaborate.log" 
