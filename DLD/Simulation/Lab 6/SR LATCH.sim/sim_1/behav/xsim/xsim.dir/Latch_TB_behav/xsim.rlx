@@ -1,0 +1,12 @@
+
+{ 
+    crc :  8889859844859009826  , 
+    ccp_crc :  0  , 
+    cmdline : " -wto 7333b1090d2849f1a84f3c293a89d11d --incr --debug typical --relax --mt 2 -L xil_defaultlib -L secureip --snapshot Latch_TB_behav xil_defaultlib.Latch_TB" , 
+    buildDate : "Jun 14 2018" , 
+    buildTime : "20:41:02" , 
+    linkCmd : "E:\\Xlinx\\Vivado\\2018.2\\data\\..\\tps\\mingw\\6.2.0\\win64.o\\nt\\bin\\gcc.exe -Wa,-W  -O -Wl,--stack,104857600 -o \"xsim.dir/Latch_TB_behav/xsimk.exe\"   \"xsim.dir/Latch_TB_behav/obj/xsim_0.win64.obj\" \"xsim.dir/Latch_TB_behav/obj/xsim_1.win64.obj\" \"E:\\Xlinx\\Vivado\\2018.2\\lib\\win64.o\\\\librdi_simulator_kernel.dll\"  \"E:\\Xlinx\\Vivado\\2018.2\\lib\\win64.o\\\\librdi_simbridge_kernel.dll\"" , 
+    aggregate_nets : 
+    [ 
+    ] 
+} 

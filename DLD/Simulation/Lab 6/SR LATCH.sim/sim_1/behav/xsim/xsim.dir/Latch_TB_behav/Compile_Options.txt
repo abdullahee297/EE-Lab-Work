@@ -1,0 +1,1 @@
+-wto "7333b1090d2849f1a84f3c293a89d11d" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "Latch_TB_behav" "xil_defaultlib.Latch_TB" -log "elaborate.log" 

@@ -1,0 +1,70 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Sun Mar 31 20:52:03 2024
+# Process ID: 13400
+# Current directory: F:/Vivado Files/SR LATCH
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent12676 F:\Vivado Files\SR LATCH\SR LATCH.xpr
+# Log file: F:/Vivado Files/SR LATCH/vivado.log
+# Journal file: F:/Vivado Files/SR LATCH\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {F:/Vivado Files/SR LATCH/SR LATCH.xpr}
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.2/data/ip'.
+open_project: Time (s): cpu = 00:00:12 ; elapsed = 00:00:07 . Memory (MB): peak = 813.797 ; gain = 124.410
+update_compile_order -fileset sources_1
+synth_design -rtl -name rtl_1
+Command: synth_design -rtl -name rtl_1
+Starting synth_design
+Using part: xc7vx485tffg1157-1
+Top: Latch
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 905.250 ; gain = 61.199
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'Latch' [F:/Vivado Files/SR LATCH/SR LATCH.srcs/sources_1/new/Latch.vhd:41]
+INFO: [Synth 8-3491] module 'nor_gate' declared at 'F:/Vivado Files/SR LATCH/SR LATCH.srcs/sources_1/new/nor_gate.vhd:34' bound to instance 'u1' of component 'nor_gate' [F:/Vivado Files/SR LATCH/SR LATCH.srcs/sources_1/new/Latch.vhd:48]
+INFO: [Synth 8-638] synthesizing module 'nor_gate' [F:/Vivado Files/SR LATCH/SR LATCH.srcs/sources_1/new/nor_gate.vhd:40]
+INFO: [Synth 8-256] done synthesizing module 'nor_gate' (1#1) [F:/Vivado Files/SR LATCH/SR LATCH.srcs/sources_1/new/nor_gate.vhd:40]
+INFO: [Synth 8-3491] module 'nor_gate' declared at 'F:/Vivado Files/SR LATCH/SR LATCH.srcs/sources_1/new/nor_gate.vhd:34' bound to instance 'u2' of component 'nor_gate' [F:/Vivado Files/SR LATCH/SR LATCH.srcs/sources_1/new/Latch.vhd:49]
+INFO: [Synth 8-256] done synthesizing module 'Latch' (2#1) [F:/Vivado Files/SR LATCH/SR LATCH.srcs/sources_1/new/Latch.vhd:41]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 959.297 ; gain = 115.246
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 959.297 ; gain = 115.246
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 959.297 ; gain = 115.246
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7vx485tffg1157-1
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:31 ; elapsed = 00:00:29 . Memory (MB): peak = 1516.363 ; gain = 672.312
+10 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:31 ; elapsed = 00:00:29 . Memory (MB): peak = 1516.363 ; gain = 672.312
+exit
+INFO: [Common 17-206] Exiting Vivado at Sun Mar 31 21:12:16 2024...

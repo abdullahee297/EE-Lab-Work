@@ -1,0 +1,8 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../SR LATCH.srcs/sources_1/new/Latch.vhd" \
+"../../../../SR LATCH.srcs/sources_1/new/nor_gate.vhd" \
+"../../../../SR LATCH.srcs/sim_1/new/latch_tb.vhd" \
+
+# Do not sort compile order
+nosort
